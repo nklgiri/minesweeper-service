@@ -1,0 +1,30 @@
+server:
+  port: ${SERVER_PORT:9041}
+
+spring:
+  application:
+    name: ${SPRING_APPLICATION_NAME:mine-sweeper}
+
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:local}
+
+springdoc:
+  api-docs:
+    enabled: false
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: false
+    path: /swagger-ui.html
+    disable-swagger-default-url: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+  health:
+    db:
+      enabled: true

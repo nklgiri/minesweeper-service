@@ -1,0 +1,36 @@
+services:
+  minesweeper-service:
+    build:
+      context: .
+    image: minesweeper-service
+    container_name: minesweeper-service-app-1
+    ports:
+      - "${SERVER_PORT}:${SERVER_PORT}"
+    env_file:
+      - .env
+    restart: unless-stopped
+    networks:
+      - mpa-network
+    environment:
+      # Add service-specific environment variables if needed
+      # Example:
+      DEPARTMENT_SERVICE_URL: http://department-service:9686
+    volumes:
+      # Log output directory binding
+      - type: bind
+        source: ./appl/logs/hr-portal/minesweeper-service
+        target: /appl/logs/hr-portal/minesweeper-service
+      # Whole appl directory binding (for JAR, configs, etc.)
+      - type: bind
+        source: ./appl
+        target: /appl
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:${SERVER_PORT}/actuator/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+networks:
+  mpa-network:
+    driver: bridge

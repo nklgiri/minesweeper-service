@@ -1,0 +1,27 @@
+<configuration>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX} [%thread] [%-5level] [%logger] [%X{correlationId}] %replace(%msg){'[\r\t\n]', ''}%n</pattern>
+       </encoder>
+    </appender>
+
+    <appender name="ROLLING" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>appl/logs/minesweeper-service/minesweeper-service.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>appl/logs/minesweeper-service/minesweeper-service-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxHistory>365</maxHistory>
+            <maxFileSize>10MB</maxFileSize>
+        </rollingPolicy>
+       <encoder>
+        <pattern>%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX} [%thread] [%-5level] [%logger] [%X{correlationId}] %replace(%msg){'[\r\t\n]', ''}%n</pattern>
+       </encoder>
+
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="ROLLING" />
+    </root>
+
+</configuration>

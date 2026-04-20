@@ -1,0 +1,12 @@
+com\minesweeper\game\model\response\GameResponse.class
+com\minesweeper\game\model\request\RevealCellRequest.class
+com\minesweeper\game\controller\MinesweeperControllerV1.class
+com\minesweeper\game\model\request\FlagCellRequest.class
+com\minesweeper\game\common\enums\GameStatus.class
+com\minesweeper\game\model\Game.class
+com\minesweeper\game\MinesweeperApplication.class
+com\minesweeper\game\service\impl\MinesweeperServiceImpl.class
+com\minesweeper\game\model\Cell.class
+com\minesweeper\game\model\request\GameRequest.class
+com\minesweeper\game\exception\GlobalExceptionHandler.class
+com\minesweeper\game\service\MinesweeperService.class

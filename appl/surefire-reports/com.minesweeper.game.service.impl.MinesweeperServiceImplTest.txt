@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.minesweeper.game.service.impl.MinesweeperServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in com.minesweeper.game.service.impl.MinesweeperServiceImplTest

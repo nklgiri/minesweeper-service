@@ -1,0 +1,26 @@
+2026-04-20T22:18:49.629+08:00 [background-preinit] [INFO ] [org.hibernate.validator.internal.util.Version] [] HV000001: Hibernate Validator 8.0.2.Final
+2026-04-20T22:18:49.688+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerExceptionTest] [] Starting MinesweeperControllerExceptionTest using Java 21.0.6 with PID 25868 (started by mpadf in C:\minesweeper-service)
+2026-04-20T22:18:49.690+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerExceptionTest] [] The following 1 profile is active: "local"
+2026-04-20T22:18:52.939+08:00 [main] [INFO ] [org.springframework.boot.test.mock.web.SpringBootMockServletContext] [] Initializing Spring TestDispatcherServlet ''
+2026-04-20T22:18:52.940+08:00 [main] [INFO ] [org.springframework.test.web.servlet.TestDispatcherServlet] [] Initializing Servlet ''
+2026-04-20T22:18:52.945+08:00 [main] [INFO ] [org.springframework.test.web.servlet.TestDispatcherServlet] [] Completed initialization in 3 ms
+2026-04-20T22:18:53.166+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerExceptionTest] [] Started MinesweeperControllerExceptionTest in 4.194 seconds (process running for 5.912)
+2026-04-20T22:18:53.483+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerV1] [] Create Game
+2026-04-20T22:18:53.496+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerV1] [] Create Game
+2026-04-20T22:18:53.517+08:00 [main] [INFO ] [org.springframework.test.context.support.AnnotationConfigContextLoaderUtils] [] Could not detect default configuration classes for test class [com.minesweeper.game.controller.MinesweeperControllerTest]: MinesweeperControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-20T22:18:53.553+08:00 [main] [INFO ] [org.springframework.boot.test.context.SpringBootTestContextBootstrapper] [] Found @SpringBootConfiguration com.minesweeper.game.MinesweeperApplication for test class com.minesweeper.game.controller.MinesweeperControllerTest
+2026-04-20T22:18:53.562+08:00 [main] [INFO ] [org.springframework.boot.devtools.restart.RestartApplicationListener] [] Restart disabled due to context in which it is running
+2026-04-20T22:18:53.623+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerTest] [] Starting MinesweeperControllerTest using Java 21.0.6 with PID 25868 (started by mpadf in C:\minesweeper-service)
+2026-04-20T22:18:53.624+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerTest] [] The following 1 profile is active: "local"
+2026-04-20T22:18:54.006+08:00 [main] [INFO ] [org.springframework.boot.test.mock.web.SpringBootMockServletContext] [] Initializing Spring TestDispatcherServlet ''
+2026-04-20T22:18:54.006+08:00 [main] [INFO ] [org.springframework.test.web.servlet.TestDispatcherServlet] [] Initializing Servlet ''
+2026-04-20T22:18:54.007+08:00 [main] [INFO ] [org.springframework.test.web.servlet.TestDispatcherServlet] [] Completed initialization in 1 ms
+2026-04-20T22:18:54.021+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerTest] [] Started MinesweeperControllerTest in 0.46 seconds (process running for 6.767)
+2026-04-20T22:18:54.038+08:00 [main] [INFO ] [com.minesweeper.game.controller.MinesweeperControllerV1] [] Create Game
+2026-04-20T22:18:54.190+08:00 [main] [INFO ] [org.springframework.test.context.support.AnnotationConfigContextLoaderUtils] [] Could not detect default configuration classes for test class [com.minesweeper.game.MinesweeperApplicationTests]: MinesweeperApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-20T22:18:54.208+08:00 [main] [INFO ] [org.springframework.boot.test.context.SpringBootTestContextBootstrapper] [] Found @SpringBootConfiguration com.minesweeper.game.MinesweeperApplication for test class com.minesweeper.game.MinesweeperApplicationTests
+2026-04-20T22:18:54.218+08:00 [main] [INFO ] [org.springframework.boot.devtools.restart.RestartApplicationListener] [] Restart disabled due to context in which it is running
+2026-04-20T22:18:54.259+08:00 [main] [INFO ] [com.minesweeper.game.MinesweeperApplicationTests] [] Starting MinesweeperApplicationTests using Java 21.0.6 with PID 25868 (started by mpadf in C:\minesweeper-service)
+2026-04-20T22:18:54.260+08:00 [main] [INFO ] [com.minesweeper.game.MinesweeperApplicationTests] [] The following 1 profile is active: "local"
+2026-04-20T22:18:58.765+08:00 [main] [INFO ] [org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver] [] Exposing 25 endpoints beneath base path '/actuator'
+2026-04-20T22:18:58.942+08:00 [main] [INFO ] [com.minesweeper.game.MinesweeperApplicationTests] [] Started MinesweeperApplicationTests in 4.725 seconds (process running for 11.689)

@@ -1,0 +1,4 @@
+com\minesweeper\game\controller\MinesweeperControllerExceptionTest.class
+com\minesweeper\game\MinesweeperApplicationTests.class
+com\minesweeper\game\controller\MinesweeperControllerTest.class
+com\minesweeper\game\service\impl\MinesweeperServiceImplTest.class
